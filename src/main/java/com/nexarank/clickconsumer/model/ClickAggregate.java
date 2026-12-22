@@ -46,6 +46,13 @@ public class ClickAggregate {
     public long getUpdatedAt() { return updatedAt; }
     public void setUpdatedAt(long updatedAt) { this.updatedAt = updatedAt; }
     private String variantId;
+
+    // Shopper session of the click being relayed. The aggregate id is
+    // query|product, NOT a session, and nexarank-api's PERSONALIZATION looks
+    // clicks up by session — so the real session id must travel with it.
+    private String sessionId;
+    public String getSessionId() { return sessionId; }
+    public void setSessionId(String sessionId) { this.sessionId = sessionId; }
     public String getVariantId() { return variantId; }
     public void setVariantId(String variantId) { this.variantId = variantId; }
 }

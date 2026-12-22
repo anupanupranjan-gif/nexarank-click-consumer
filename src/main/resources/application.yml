@@ -13,6 +13,8 @@ nexarank:
     base-url: ${NEXARANK_API_URL:http://nexarank-api.default.svc.cluster.local/api/v1}
     tenant-id: ${NEXARANK_TENANT_ID:default}
     project-id: ${NEXARANK_PROJECT_ID:main}
+    # Must match nexarank-api's INTERNAL_API_KEY (nexarank-credentials/internal-api-key).
+    api-key: ${NEXARANK_API_KEY:}
 
 server:
   port: 8080

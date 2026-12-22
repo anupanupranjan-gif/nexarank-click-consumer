@@ -51,6 +51,7 @@ public class ClickEventConsumer {
             .orElseGet(() -> createNew(query, event));
 
         // Update aggregate
+        aggregate.setSessionId(event.getSessionId());
         aggregate.setClickCount(aggregate.getClickCount() + 1);
         aggregate.setLastClickedAt(event.getTimestamp());
 
